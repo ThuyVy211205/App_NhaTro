@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.example.nhatroapp-debug-4:/layout_activity_add_edit_room.xml.flat",
+        "source": "com.example.nhatroapp-main-6:/layout/activity_add_edit_room.xml"
+    },
+    {
+        "merged": "com.example.nhatroapp-debug-4:/drawable_ic_launcher.xml.flat",
+        "source": "com.example.nhatroapp-main-6:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.nhatroapp-debug-4:/drawable_bg_search.xml.flat",
+        "source": "com.example.nhatroapp-main-6:/drawable/bg_search.xml"
+    },
+    {
+        "merged": "com.example.nhatroapp-debug-4:/drawable_bg_tag_green.xml.flat",
+        "source": "com.example.nhatroapp-main-6:/drawable/bg_tag_green.xml"
+    },
+    {
+        "merged": "com.example.nhatroapp-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.nhatroapp-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.nhatroapp-debug-4:/layout_item_room.xml.flat",
+        "source": "com.example.nhatroapp-main-6:/layout/item_room.xml"
+    },
+    {
+        "merged": "com.example.nhatroapp-debug-4:/drawable_bg_spinner.xml.flat",
+        "source": "com.example.nhatroapp-main-6:/drawable/bg_spinner.xml"
+    },
+    {
+        "merged": "com.example.nhatroapp-debug-4:/drawable_bg_tag_red.xml.flat",
+        "source": "com.example.nhatroapp-main-6:/drawable/bg_tag_red.xml"
+    }
+]

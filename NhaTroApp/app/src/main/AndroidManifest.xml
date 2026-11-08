@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:icon="@drawable/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NhaTro">
+
+        <!-- Màn hình chính: danh sách phòng -->
+        <activity
+            android:name=".view.MainActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Màn hình thêm / sửa phòng -->
+        <activity
+            android:name=".view.AddEditRoomActivity"
+            android:label="Thêm / Sửa Phòng"
+            android:windowSoftInputMode="adjustResize" />
+
+    </application>
+</manifest>
