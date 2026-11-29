@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:2:1-29:12
-INJECTED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:2:1-29:12
-INJECTED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:2:1-29:12
-INJECTED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:2:1-29:12
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:2:1-54:12
+INJECTED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:2:1-54:12
+INJECTED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:2:1-54:12
+INJECTED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:2:1-54:12
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\user\.gradle\caches\8.13\transforms\599a5935c2166e8e0b398a0aed9a2d82\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\user\.gradle\caches\8.13\transforms\7eb027e7305127024cd5dad21ffe3a42\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
 MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\user\.gradle\caches\8.13\transforms\e8fff721aeb0d5038c27a6c1d4cf23fc\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
@@ -12,6 +12,7 @@ MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] C:\Users\user\.gradle\
 MERGED from [androidx.recyclerview:recyclerview:1.3.2] C:\Users\user\.gradle\caches\8.13\transforms\1c633396272abb962b06baa742e76edd\transformed\recyclerview-1.3.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\user\.gradle\caches\8.13\transforms\b8b6d42c6730402ebe1ed69b252eb7e4\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.2.0] C:\Users\user\.gradle\caches\8.13\transforms\d2a1a10fc61d119ab4de67d6c729849a\transformed\coordinatorlayout-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\user\.gradle\caches\8.13\transforms\a83e2bafd35eacbbbc2025f06073a9e0\transformed\glide-4.16.0\AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\user\.gradle\caches\8.13\transforms\de1402ef7b077b76eca13e0e49313b39\transformed\fragment-1.3.6\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.activity:activity:1.8.0] C:\Users\user\.gradle\caches\8.13\transforms\c3bf0daa3ed0d766d908a7109b6ab632\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\user\.gradle\caches\8.13\transforms\baccc97e720ce549c2c1c2d46165f9ca\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
@@ -36,10 +37,12 @@ MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\user\.gradle\caches\8.
 MERGED from [androidx.customview:customview:1.1.0] C:\Users\user\.gradle\caches\8.13\transforms\7baa3aec0124e9265345b77b09d593f9\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.core:core:1.9.0] C:\Users\user\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:17:1-30:12
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\user\.gradle\caches\8.13\transforms\4393d66053a2d88a53d125480d5b43d7\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\97be29755e6b940ef3dec554e527f2c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\user\.gradle\caches\8.13\transforms\5e1098d3f7a52d497024e72cf6cb67a6\transformed\gifdecoder-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\user\.gradle\caches\8.13\transforms\2ccc799c226fa613ef815a6e767438be\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\8.13\transforms\dac026611e494124e2f9ae76190a7245\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\d6a6609be3abdf8374b0266aed4c9246\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\user\.gradle\caches\8.13\transforms\9949209e61803d227d3ed81fcc7802ce\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\97be29755e6b940ef3dec554e527f2c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
 MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\user\.gradle\caches\8.13\transforms\fd03f2aa5276cf78db053a07078f9689\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\user\.gradle\caches\8.13\transforms\a04584770a49cc02449dadedd502c584\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\user\.gradle\caches\8.13\transforms\97069dfc2f9675b7bd2ab4490ce44068\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
@@ -54,9 +57,17 @@ MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\user\.g
 		INJECTED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml
 	xmlns:android
 		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:4:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:5:5-79
+	android:name
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:5:22-76
 application
-ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:4:5-28:19
-INJECTED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:4:5-28:19
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:7:5-53:19
+INJECTED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:7:5-53:19
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\user\.gradle\caches\8.13\transforms\599a5935c2166e8e0b398a0aed9a2d82\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\user\.gradle\caches\8.13\transforms\599a5935c2166e8e0b398a0aed9a2d82\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\user\.gradle\caches\8.13\transforms\7eb027e7305127024cd5dad21ffe3a42\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -67,52 +78,80 @@ MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\user\.gradle\c
 MERGED from [androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\user\.gradle\caches\8.13\transforms\9e71723e3e0bf95ef9c5f8429bc855a8\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.core:core:1.9.0] C:\Users\user\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
 MERGED from [androidx.core:core:1.9.0] C:\Users\user\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:28:5-89
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\97be29755e6b940ef3dec554e527f2c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\97be29755e6b940ef3dec554e527f2c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\8.13\transforms\dac026611e494124e2f9ae76190a7245\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\8.13\transforms\dac026611e494124e2f9ae76190a7245\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\d6a6609be3abdf8374b0266aed4c9246\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\d6a6609be3abdf8374b0266aed4c9246\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\97be29755e6b940ef3dec554e527f2c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\97be29755e6b940ef3dec554e527f2c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
 	android:extractNativeLibs
 		INJECTED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.9.0] C:\Users\user\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:8:9-35
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:11:9-35
 	android:label
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:6:9-41
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:9:9-41
 	android:icon
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:7:9-45
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:10:9-45
 	android:allowBackup
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:5:9-35
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:8:9-35
 	android:theme
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:9:9-44
-activity#com.example.nhatroapp.view.MainActivity
-ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:12:9-20:20
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:14:9-44
+	android:networkSecurityConfig
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:13:9-69
+	android:usesCleartextTraffic
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:12:9-44
+activity#com.example.nhatroapp.view.LoginActivity
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:17:9-25:20
 	android:label
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:15:13-45
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:20:13-38
 	android:exported
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:14:13-36
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:19:13-36
 	android:name
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:13:13-46
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:18:13-47
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:16:13-19:29
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:21:13-24:29
 action#android.intent.action.MAIN
-ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:17:17-69
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:22:17-69
 	android:name
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:17:25-66
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:22:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:18:17-77
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:23:17-77
 	android:name
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:18:27-74
-activity#com.example.nhatroapp.view.AddEditRoomActivity
-ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:23:9-26:58
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:23:27-74
+activity#com.example.nhatroapp.view.RegisterActivity
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:28:9-30:49
 	android:label
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:25:13-45
-	android:windowSoftInputMode
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:26:13-55
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:30:13-46
 	android:name
-		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:24:13-53
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:29:13-50
+activity#com.example.nhatroapp.view.MainActivity
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:33:9-35:48
+	android:label
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:35:13-45
+	android:name
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:34:13-46
+activity#com.example.nhatroapp.view.RoomDetailActivity
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:38:9-40:46
+	android:label
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:40:13-43
+	android:name
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:39:13-52
+activity#com.example.nhatroapp.view.PaymentActivity
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:43:9-45:51
+	android:label
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:45:13-48
+	android:name
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:44:13-49
+activity#com.example.nhatroapp.view.AddEditRoomActivity
+ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:48:9-51:58
+	android:label
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:50:13-58
+	android:windowSoftInputMode
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:51:13-55
+	android:name
+		ADDED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml:49:13-53
 uses-sdk
 INJECTED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Documents\BC_LTTBDD\NhaTroApp\app\src\main\AndroidManifest.xml
@@ -133,6 +172,8 @@ MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\user\.gradle\caches\8.13
 MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\user\.gradle\caches\8.13\transforms\b8b6d42c6730402ebe1ed69b252eb7e4\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.2.0] C:\Users\user\.gradle\caches\8.13\transforms\d2a1a10fc61d119ab4de67d6c729849a\transformed\coordinatorlayout-1.2.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.2.0] C:\Users\user\.gradle\caches\8.13\transforms\d2a1a10fc61d119ab4de67d6c729849a\transformed\coordinatorlayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\user\.gradle\caches\8.13\transforms\a83e2bafd35eacbbbc2025f06073a9e0\transformed\glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\user\.gradle\caches\8.13\transforms\a83e2bafd35eacbbbc2025f06073a9e0\transformed\glide-4.16.0\AndroidManifest.xml:5:5-7:41
 MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\user\.gradle\caches\8.13\transforms\de1402ef7b077b76eca13e0e49313b39\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.fragment:fragment:1.3.6] C:\Users\user\.gradle\caches\8.13\transforms\de1402ef7b077b76eca13e0e49313b39\transformed\fragment-1.3.6\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.activity:activity:1.8.0] C:\Users\user\.gradle\caches\8.13\transforms\c3bf0daa3ed0d766d908a7109b6ab632\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
@@ -181,14 +222,18 @@ MERGED from [androidx.core:core:1.9.0] C:\Users\user\.gradle\caches\8.13\transfo
 MERGED from [androidx.core:core:1.9.0] C:\Users\user\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\user\.gradle\caches\8.13\transforms\4393d66053a2d88a53d125480d5b43d7\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\user\.gradle\caches\8.13\transforms\4393d66053a2d88a53d125480d5b43d7\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\97be29755e6b940ef3dec554e527f2c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\97be29755e6b940ef3dec554e527f2c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\user\.gradle\caches\8.13\transforms\5e1098d3f7a52d497024e72cf6cb67a6\transformed\gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\user\.gradle\caches\8.13\transforms\5e1098d3f7a52d497024e72cf6cb67a6\transformed\gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\user\.gradle\caches\8.13\transforms\2ccc799c226fa613ef815a6e767438be\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\user\.gradle\caches\8.13\transforms\2ccc799c226fa613ef815a6e767438be\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\8.13\transforms\dac026611e494124e2f9ae76190a7245\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\8.13\transforms\dac026611e494124e2f9ae76190a7245\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\d6a6609be3abdf8374b0266aed4c9246\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\d6a6609be3abdf8374b0266aed4c9246\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\user\.gradle\caches\8.13\transforms\9949209e61803d227d3ed81fcc7802ce\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\user\.gradle\caches\8.13\transforms\9949209e61803d227d3ed81fcc7802ce\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\97be29755e6b940ef3dec554e527f2c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\user\.gradle\caches\8.13\transforms\97be29755e6b940ef3dec554e527f2c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\user\.gradle\caches\8.13\transforms\fd03f2aa5276cf78db053a07078f9689\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\user\.gradle\caches\8.13\transforms\fd03f2aa5276cf78db053a07078f9689\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\user\.gradle\caches\8.13\transforms\a04584770a49cc02449dadedd502c584\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44

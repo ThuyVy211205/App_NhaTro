@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Official Facebook Blue Circle Background -->
+    <path
+        android:fillColor="#1877F2"
+        android:pathData="M50,0 C22.386,0 0,22.386 0,50 C0,77.614 22.386,100 50,100 C77.614,100 100,77.614 100,50 C100,22.386 77.614,0 50,0 Z" />
+
+    <!-- Compact Perfectly Proportioned Facebook 'f' Logo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,46 L54,46 L54,74 L43,74 L43,46 L38,46 L38,37 L43,37 L43,32.5 C43,27 47.5,23 53,23 L62,23 L62,32 L56,32 C54.9,32 54,32.9 54,34 L54,37 L62,37 L62,46 Z" />
+</vector>

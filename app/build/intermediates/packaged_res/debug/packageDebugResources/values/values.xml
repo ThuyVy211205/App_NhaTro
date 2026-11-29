@@ -7,7 +7,7 @@
     <color name="colorPrimaryDark">#002171</color>
     <color name="colorTagGreen">#2E7D32</color>
     <color name="colorTagRed">#C62828</color>
-    <string name="app_name">Quản Lý Nhà Trọ</string>
+    <string name="app_name">Đặt Phòng Trực Tuyến</string>
     <style name="Theme.NhaTro" parent="Theme.MaterialComponents.Light.NoActionBar">
         <item name="colorPrimary">@color/colorPrimary</item>
         <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>

@@ -1,56 +1,86 @@
 package com.example.nhatroapp.model;
 
+import java.io.Serializable;
+import java.util.Locale;
+
 /**
- * MODEL – Đại diện cho 1 phòng trọ
- * Không chứa logic xử lý, chỉ lưu dữ liệu.
+ * MODEL – Đại diện phòng trọ với 3 Trạng Thái Chuẩn:
+ * 1. AVAILABLE = 🟢 Còn trống
+ * 2. BOOKED    = 🟠 Đã đặt (Khách đặt chờ duyệt/thanh toán)
+ * 3. OCCUPIED  = 🔴 Đang thuê (Admin đã duyệt cho ở)
  */
-public class Room {
+public class Room implements Serializable {
 
-    private String maPhong;       // Mã phòng (VD: P101)
-    private String tenPhong;      // Tên phòng (VD: Phòng 101)
-    private double giaThue;       // Giá thuê (VND/tháng)
-    private boolean occupied;     // true = Đã thuê | false = Còn trống
-    private String tenNguoiThue;  // Tên người thuê (để trống nếu còn trống)
-    private String soDienThoai;   // Số điện thoại người thuê
-    private String ghiChu;        // Ghi chú thêm
+    private int id;
+    private String roomCode;
+    private String roomName;
+    private double price;
+    private String description;
+    private String imageUrl;
+    private String status; // AVAILABLE | BOOKED | OCCUPIED
+    private String createdDate;
+    private Tenant tenant;
 
-    // ── Constructor đầy đủ ──
-    public Room(String maPhong, String tenPhong, double giaThue, boolean occupied,
-                String tenNguoiThue, String soDienThoai, String ghiChu) {
-        this.maPhong      = maPhong;
-        this.tenPhong     = tenPhong;
-        this.giaThue      = giaThue;
-        this.occupied     = occupied;
-        this.tenNguoiThue = tenNguoiThue;
-        this.soDienThoai  = soDienThoai;
-        this.ghiChu       = ghiChu;
+    public Room() {}
+
+    public Room(int id, String roomCode, String roomName, double price, String status,
+                String description, String imageUrl, Tenant tenant) {
+        this.id          = id;
+        this.roomCode    = roomCode;
+        this.roomName    = roomName;
+        this.price       = price;
+        this.status      = status;
+        this.description = description;
+        this.imageUrl    = imageUrl;
+        this.tenant      = tenant;
     }
 
-    // ── Getters ──
-    public String getMaPhong()      { return maPhong; }
-    public String getTenPhong()     { return tenPhong; }
-    public double getGiaThue()      { return giaThue; }
-    public boolean isOccupied()     { return occupied; }
-    public String getTenNguoiThue() { return tenNguoiThue; }
-    public String getSoDienThoai()  { return soDienThoai; }
-    public String getGhiChu()       { return ghiChu; }
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
 
-    // ── Setters ──
-    public void setMaPhong(String maPhong)           { this.maPhong = maPhong; }
-    public void setTenPhong(String tenPhong)         { this.tenPhong = tenPhong; }
-    public void setGiaThue(double giaThue)           { this.giaThue = giaThue; }
-    public void setOccupied(boolean occupied)        { this.occupied = occupied; }
-    public void setTenNguoiThue(String tenNguoiThue) { this.tenNguoiThue = tenNguoiThue; }
-    public void setSoDienThoai(String soDienThoai)   { this.soDienThoai = soDienThoai; }
-    public void setGhiChu(String ghiChu)             { this.ghiChu = ghiChu; }
+    public String getRoomCode() { return roomCode; }
+    public void setRoomCode(String roomCode) { this.roomCode = roomCode; }
 
-    // Tiện ích hiển thị giá dạng "2,500,000 đ"
+    public String getRoomName() { return roomName; }
+    public void setRoomName(String roomName) { this.roomName = roomName; }
+
+    public double getPrice() { return price; }
+    public void setPrice(double price) { this.price = price; }
+
+    public String getStatus() { return status; }
+    public void setStatus(String status) { this.status = status; }
+
+    public String getDescription() { return description; }
+    public void setDescription(String description) { this.description = description; }
+
+    public String getImageUrl() { return imageUrl; }
+    public void setImageUrl(String imageUrl) { this.imageUrl = imageUrl; }
+
+    public String getCreatedDate() { return createdDate; }
+    public void setCreatedDate(String createdDate) { this.createdDate = createdDate; }
+
+    public Tenant getTenant() { return tenant; }
+    public void setTenant(Tenant tenant) { this.tenant = tenant; }
+
+    public boolean isBooked() {
+        return "BOOKED".equalsIgnoreCase(status);
+    }
+
+    public boolean isOccupied() {
+        return "OCCUPIED".equalsIgnoreCase(status);
+    }
+
+    public boolean isAvailable() {
+        return "AVAILABLE".equalsIgnoreCase(status) || status == null;
+    }
+
     public String getGiaThueChuoiDep() {
-        return String.format(java.util.Locale.US, "%,.0f đ", giaThue);
+        return String.format(Locale.US, "%,.0f đ", price);
     }
 
-    // Trạng thái dạng chuỗi
     public String getTinhTrangText() {
-        return occupied ? "Đã thuê" : "Còn trống";
+        if (isBooked()) return "Đã đặt";
+        if (isOccupied()) return "Đang thuê";
+        return "Còn trống";
     }
 }

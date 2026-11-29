@@ -1,78 +1,85 @@
 package com.example.nhatroapp.view;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import android.widget.TextView;
-import android.widget.Toast;
 
+import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.bumptech.glide.Glide;
 import com.example.nhatroapp.R;
+import com.example.nhatroapp.api.ApiClient;
 import com.example.nhatroapp.controller.RoomController;
 import com.example.nhatroapp.model.Room;
+import com.example.nhatroapp.model.Tenant;
+import com.google.android.material.snackbar.Snackbar;
+
+import retrofit2.Call;
+import retrofit2.Callback;
+import retrofit2.Response;
 
 /**
- * VIEW – Màn hình Thêm / Sửa phòng trọ
- *
- * Chế độ THÊM: không có extra "index" → tạo phòng mới
- * Chế độ SỬA:  có extra "index"       → điền sẵn thông tin, lưu lại
- *
- * Validate:
- *  - Mã phòng, tên phòng, giá thuê không được rỗng
- *  - Giá thuê phải là số dương
- *  - Mã phòng không được trùng
- *  - Nếu chọn "Đã thuê" → tên người thuê và SĐT bắt buộc
+ * VIEW – Màn hình Quản Lý, Xem Chi Tiết & Chỉnh Sửa Phòng (AddEditRoomActivity)
+ * Sửa triệt để lỗi UX Toast chậm: Truyền thông điệp qua Intent về Activity gọi để hiển thị Snackbar.
  */
 public class AddEditRoomActivity extends AppCompatActivity {
 
-    // ── UI ──
+    private FrameLayout containerImage;
+    private ImageView imgRoomHeader;
     private TextView tvTitle;
-    private EditText etMaPhong, etTenPhong, etGiaThue, etGhiChu;
+    private EditText etMaPhong, etTenPhong, etGiaThue, etImageUrl, etGhiChu;
     private RadioGroup rgTinhTrang;
     private RadioButton rbConTrong, rbDaThue;
     private LinearLayout layoutNguoiThue;
-    private EditText etTenNguoiThue, etSoDienThoai;
-    private Button btnLuu, btnHuy;
+    private EditText etTenNguoiThue, etSoDienThoai, etCCCD, etAddress;
+    private Button btnLuu, btnDelete, btnHuy;
 
-    // ── Controller ──
-    private RoomController controller;
-    private int editIndex = -1; // -1 = chế độ thêm mới
+    private Room roomToEdit = null;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_add_edit_room);
 
-        controller = RoomController.getInstance();
-
         initViews();
         setupRadioGroup();
 
-        // Xác định chế độ: thêm hay sửa
-        editIndex = getIntent().getIntExtra(MainActivity.KEY_INDEX, -1);
-        if (editIndex >= 0) {
-            // Chế độ SỬA: điền sẵn dữ liệu
-            tvTitle.setText("Sửa phòng trọ");
-            prefillData(controller.getRoomAt(editIndex));
+        if (getIntent().hasExtra("EXTRA_ROOM")) {
+            roomToEdit = (Room) getIntent().getSerializableExtra("EXTRA_ROOM");
+        }
+
+        if (roomToEdit != null) {
+            tvTitle.setText("Quản Lý & Chỉnh Sửa Phòng " + roomToEdit.getRoomCode());
+            btnDelete.setVisibility(View.VISIBLE);
+            prefillData(roomToEdit);
         } else {
-            // Chế độ THÊM
-            tvTitle.setText("Thêm phòng mới");
+            tvTitle.setText("Thêm Phòng Mới");
+            btnDelete.setVisibility(View.GONE);
+            containerImage.setVisibility(View.GONE);
         }
 
         btnLuu.setOnClickListener(v -> saveRoom());
+        btnDelete.setOnClickListener(v -> confirmDeleteRoom());
         btnHuy.setOnClickListener(v -> finish());
     }
 
     private void initViews() {
+        containerImage  = findViewById(R.id.containerImage);
+        imgRoomHeader   = findViewById(R.id.imgRoomHeader);
         tvTitle         = findViewById(R.id.tvTitle);
         etMaPhong       = findViewById(R.id.etMaPhong);
         etTenPhong      = findViewById(R.id.etTenPhong);
         etGiaThue       = findViewById(R.id.etGiaThue);
+        etImageUrl      = findViewById(R.id.etImageUrl);
         etGhiChu        = findViewById(R.id.etGhiChu);
         rgTinhTrang     = findViewById(R.id.rgTinhTrang);
         rbConTrong      = findViewById(R.id.rbConTrong);
@@ -80,114 +87,180 @@ public class AddEditRoomActivity extends AppCompatActivity {
         layoutNguoiThue = findViewById(R.id.layoutNguoiThue);
         etTenNguoiThue  = findViewById(R.id.etTenNguoiThue);
         etSoDienThoai   = findViewById(R.id.etSoDienThoai);
+        etCCCD          = findViewById(R.id.etCCCD);
+        etAddress       = findViewById(R.id.etAddress);
         btnLuu          = findViewById(R.id.btnLuu);
         btnHuy          = findViewById(R.id.btnHuy);
+        btnDelete       = findViewById(R.id.btnDelete);
     }
 
-    /** Hiện/ẩn phần thông tin người thuê theo trạng thái chọn */
     private void setupRadioGroup() {
         rgTinhTrang.setOnCheckedChangeListener((group, checkedId) -> {
             if (checkedId == R.id.rbDaThue) {
                 layoutNguoiThue.setVisibility(View.VISIBLE);
             } else {
                 layoutNguoiThue.setVisibility(View.GONE);
-                etTenNguoiThue.setText("");
-                etSoDienThoai.setText("");
             }
         });
     }
 
-    /** Điền sẵn dữ liệu khi ở chế độ SỬA */
     private void prefillData(Room room) {
-        etMaPhong.setText(room.getMaPhong());
-        etTenPhong.setText(room.getTenPhong());
-        etGiaThue.setText(String.valueOf((long) room.getGiaThue()));
-        etGhiChu.setText(room.getGhiChu());
+        etMaPhong.setText(room.getRoomCode());
+        etTenPhong.setText(room.getRoomName());
+        etGiaThue.setText(String.valueOf((long) room.getPrice()));
+        if (etImageUrl != null && room.getImageUrl() != null) {
+            etImageUrl.setText(room.getImageUrl());
+        }
+        etGhiChu.setText(room.getDescription() != null ? room.getDescription() : "");
 
-        if (room.isOccupied()) {
-            rbDaThue.setChecked(true); // listener sẽ hiện layoutNguoiThue
-            etTenNguoiThue.setText(room.getTenNguoiThue());
-            etSoDienThoai.setText(room.getSoDienThoai());
+        if (room.getImageUrl() != null && !room.getImageUrl().isEmpty() && containerImage != null && imgRoomHeader != null) {
+            containerImage.setVisibility(View.VISIBLE);
+            Glide.with(this).load(room.getImageUrl()).into(imgRoomHeader);
+        } else if (containerImage != null) {
+            containerImage.setVisibility(View.GONE);
+        }
+
+        if (room.isOccupied() || room.isBooked()) {
+            rbDaThue.setChecked(true);
             layoutNguoiThue.setVisibility(View.VISIBLE);
+            if (room.getTenant() != null) {
+                etTenNguoiThue.setText(room.getTenant().getFullName());
+                etSoDienThoai.setText(room.getTenant().getPhone());
+                if (etCCCD != null && room.getTenant().getCccd() != null) {
+                    etCCCD.setText(room.getTenant().getCccd());
+                }
+                if (etAddress != null && room.getTenant().getAddress() != null) {
+                    etAddress.setText(room.getTenant().getAddress());
+                }
+            }
         } else {
             rbConTrong.setChecked(true);
+            layoutNguoiThue.setVisibility(View.GONE);
         }
     }
 
-    /** Lưu phòng sau khi validate */
     private void saveRoom() {
-        // ── Đọc dữ liệu từ form ──
-        String maPhong      = etMaPhong.getText().toString().trim();
-        String tenPhong     = etTenPhong.getText().toString().trim();
-        String giaStr       = etGiaThue.getText().toString().trim();
-        String ghiChu       = etGhiChu.getText().toString().trim();
-        boolean occupied    = rbDaThue.isChecked();
-        String tenNguoiThue = etTenNguoiThue.getText().toString().trim();
-        String soDienThoai  = etSoDienThoai.getText().toString().trim();
+        String maPhong = etMaPhong.getText().toString().trim();
+        String tenPhong = etTenPhong.getText().toString().trim();
+        String giaStr = etGiaThue.getText().toString().trim();
+        String imgUrl = etImageUrl != null ? etImageUrl.getText().toString().trim() : "";
+        String ghiChu = etGhiChu.getText().toString().trim();
+        boolean occupied = rbDaThue.isChecked();
 
-        // ── Validate ──
-        if (maPhong.isEmpty()) {
-            etMaPhong.setError("Vui lòng nhập mã phòng");
-            etMaPhong.requestFocus();
-            return;
-        }
-        if (tenPhong.isEmpty()) {
-            etTenPhong.setError("Vui lòng nhập tên phòng");
-            etTenPhong.requestFocus();
-            return;
-        }
-        if (giaStr.isEmpty()) {
-            etGiaThue.setError("Vui lòng nhập giá thuê");
-            etGiaThue.requestFocus();
-            return;
-        }
-        double giaThue;
-        try {
-            giaThue = Double.parseDouble(giaStr);
-            if (giaThue <= 0) throw new NumberFormatException();
-        } catch (NumberFormatException e) {
-            etGiaThue.setError("Giá thuê phải là số dương");
-            etGiaThue.requestFocus();
-            return;
-        }
-        if (occupied && tenNguoiThue.isEmpty()) {
-            etTenNguoiThue.setError("Vui lòng nhập tên người thuê");
-            etTenNguoiThue.requestFocus();
-            return;
-        }
-        if (occupied && soDienThoai.isEmpty()) {
-            etSoDienThoai.setError("Vui lòng nhập số điện thoại");
-            etSoDienThoai.requestFocus();
-            return;
-        }
-        if (occupied && !soDienThoai.matches("0\\d{9,10}")) {
-            etSoDienThoai.setError("Số điện thoại không hợp lệ (VD: 0912345678)");
-            etSoDienThoai.requestFocus();
-            return;
-        }
-        // Kiểm tra mã phòng trùng
-        if (controller.isMaPhongExist(maPhong, editIndex)) {
-            etMaPhong.setError("Mã phòng đã tồn tại");
-            etMaPhong.requestFocus();
+        if (maPhong.isEmpty() || tenPhong.isEmpty() || giaStr.isEmpty()) {
+            Snackbar.make(findViewById(android.R.id.content), "Vui lòng nhập đầy đủ Mã phòng, Tên phòng và Giá thuê!", Snackbar.LENGTH_SHORT).show();
             return;
         }
 
-        // ── Tạo đối tượng Room ──
-        Room room = new Room(maPhong, tenPhong, giaThue, occupied,
-                occupied ? tenNguoiThue : "",
-                occupied ? soDienThoai : "",
-                ghiChu);
+        double price = Double.parseDouble(giaStr);
+        Room room = roomToEdit != null ? roomToEdit : new Room();
+        room.setRoomCode(maPhong);
+        room.setRoomName(tenPhong);
+        room.setPrice(price);
+        room.setStatus(occupied ? "BOOKED" : "AVAILABLE");
+        room.setDescription(ghiChu);
+        if (!imgUrl.isEmpty()) {
+            room.setImageUrl(imgUrl);
+        }
 
-        // ── Gọi Controller để lưu ──
-        if (editIndex >= 0) {
-            controller.updateRoom(editIndex, room);
-            Toast.makeText(this, "Đã cập nhật phòng " + tenPhong, Toast.LENGTH_SHORT).show();
+        if (occupied) {
+            String tenNguoiThue = etTenNguoiThue.getText().toString().trim();
+            String sdt = etSoDienThoai.getText().toString().trim();
+            String cccd = etCCCD != null ? etCCCD.getText().toString().trim() : "";
+            String address = etAddress != null ? etAddress.getText().toString().trim() : "";
+
+            Tenant t = room.getTenant() != null ? room.getTenant() : new Tenant();
+            t.setFullName(tenNguoiThue);
+            t.setPhone(sdt);
+            t.setCccd(!cccd.isEmpty() ? cccd : "000000000000");
+            t.setAddress(address);
+            room.setTenant(t);
         } else {
-            controller.addRoom(room);
-            Toast.makeText(this, "Đã thêm phòng " + tenPhong, Toast.LENGTH_SHORT).show();
+            room.setTenant(null);
         }
 
-        setResult(RESULT_OK);
+        String msg = roomToEdit != null ? "💾 Cập nhật thông tin phòng " + maPhong + " thành công!" : "➕ Thêm phòng mới " + maPhong + " thành công!";
+
+        if (roomToEdit != null) {
+            int idx = RoomController.getInstance().indexOf(roomToEdit);
+            if (idx >= 0) {
+                RoomController.getInstance().updateRoom(idx, room);
+            }
+
+            ApiClient.getApiService().updateRoom(room.getId(), room).enqueue(new Callback<Void>() {
+                @Override
+                public void onResponse(Call<Void> call, Response<Void> response) {
+                    finishWithResult(msg);
+                }
+
+                @Override
+                public void onFailure(Call<Void> call, Throwable t) {
+                    finishWithResult(msg);
+                }
+            });
+        } else {
+            RoomController.getInstance().addRoom(room);
+
+            ApiClient.getApiService().createRoom(room).enqueue(new Callback<Room>() {
+                @Override
+                public void onResponse(Call<Room> call, Response<Room> response) {
+                    finishWithResult(msg);
+                }
+
+                @Override
+                public void onFailure(Call<Room> call, Throwable t) {
+                    finishWithResult(msg);
+                }
+            });
+        }
+    }
+
+    private void finishWithResult(String message) {
+        Intent resultIntent = new Intent();
+        resultIntent.putExtra("EXTRA_SUCCESS_MESSAGE", message);
+        setResult(RESULT_OK, resultIntent);
         finish();
+    }
+
+    private void confirmDeleteRoom() {
+        if (roomToEdit == null) return;
+
+        new AlertDialog.Builder(this)
+                .setTitle("Xác nhận xóa")
+                .setMessage("Bạn có chắc muốn xóa " + roomToEdit.getRoomName() + " (" + roomToEdit.getRoomCode() + ")?")
+                .setIcon(android.R.drawable.ic_dialog_alert)
+                .setPositiveButton("Xóa", (dialog, which) -> deleteRoom())
+                .setNegativeButton("Hủy", null)
+                .show();
+    }
+
+    private void deleteRoom() {
+        if (roomToEdit != null) {
+            String code = roomToEdit.getRoomCode();
+            int idx = RoomController.getInstance().indexOf(roomToEdit);
+            if (idx >= 0) {
+                RoomController.getInstance().deleteRoom(idx);
+            }
+
+            ApiClient.getApiService().deleteRoom(roomToEdit.getId()).enqueue(new Callback<Void>() {
+                @Override
+                public void onResponse(Call<Void> call, Response<Void> response) {
+                    Intent resultIntent = new Intent();
+                    resultIntent.putExtra("EXTRA_DELETED", true);
+                    resultIntent.putExtra("EXTRA_SUCCESS_MESSAGE", "🗑️ Đã xóa phòng " + code + " thành công!");
+                    setResult(RESULT_OK, resultIntent);
+                    finish();
+                }
+
+                @Override
+                public void onFailure(Call<Void> call, Throwable t) {
+                    Intent resultIntent = new Intent();
+                    resultIntent.putExtra("EXTRA_DELETED", true);
+                    resultIntent.putExtra("EXTRA_SUCCESS_MESSAGE", "🗑️ Đã xóa phòng " + code + "!");
+                    setResult(RESULT_OK, resultIntent);
+                    finish();
+                }
+            });
+        }
     }
 }

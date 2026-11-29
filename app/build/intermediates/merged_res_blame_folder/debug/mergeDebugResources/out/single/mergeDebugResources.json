@@ -1,34 +1,154 @@
 [
     {
-        "merged": "com.example.nhatroapp-debug-4:/layout_activity_add_edit_room.xml.flat",
-        "source": "com.example.nhatroapp-main-6:/layout/activity_add_edit_room.xml"
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_social_messenger.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_social_messenger.xml"
     },
     {
-        "merged": "com.example.nhatroapp-debug-4:/drawable_ic_launcher.xml.flat",
-        "source": "com.example.nhatroapp-main-6:/drawable/ic_launcher.xml"
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_center_add_room.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_center_add_room.xml"
     },
     {
-        "merged": "com.example.nhatroapp-debug-4:/drawable_bg_search.xml.flat",
-        "source": "com.example.nhatroapp-main-6:/drawable/bg_search.xml"
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\activity_login.xml"
     },
     {
-        "merged": "com.example.nhatroapp-debug-4:/drawable_bg_tag_green.xml.flat",
-        "source": "com.example.nhatroapp-main-6:/drawable/bg_tag_green.xml"
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_admin_shield.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_admin_shield.xml"
     },
     {
-        "merged": "com.example.nhatroapp-debug-4:/layout_activity_main.xml.flat",
-        "source": "com.example.nhatroapp-main-6:/layout/activity_main.xml"
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_logo_app.webp.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\logo_app.webp"
     },
     {
-        "merged": "com.example.nhatroapp-debug-4:/layout_item_room.xml.flat",
-        "source": "com.example.nhatroapp-main-6:/layout/item_room.xml"
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\activity_main.xml"
     },
     {
-        "merged": "com.example.nhatroapp-debug-4:/drawable_bg_spinner.xml.flat",
-        "source": "com.example.nhatroapp-main-6:/drawable/bg_spinner.xml"
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_activity_add_edit_room.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\activity_add_edit_room.xml"
     },
     {
-        "merged": "com.example.nhatroapp-debug-4:/drawable_bg_tag_red.xml.flat",
-        "source": "com.example.nhatroapp-main-6:/drawable/bg_tag_red.xml"
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_fragment_booking.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\fragment_booking.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_bg_tag_red.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\bg_tag_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_bg_search.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\bg_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_nav_booking.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_nav_booking.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_bg_spinner.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\bg_spinner.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_nav_dashboard.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_nav_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_center_search_room.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_center_search_room.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_activity_room_detail.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\activity_room_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_activity_payment.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\activity_payment.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_nav_profile.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_nav_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_fragment_room.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\fragment_room.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_social_facebook.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_social_facebook.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.example.nhatroapp-debug-4:/layout_fragment_dashboard.xml.flat",
+        "source": "com.example.nhatroapp-main-6:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_nav_room.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_nav_room.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_social_instagram.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_social_instagram.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_logo_app_nhatro.png.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\logo_app_nhatro.png"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\menu_bottom_nav_customer.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\menu\\bottom_nav_customer.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_item_room.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\item_room.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_nav_revenue.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_nav_revenue.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\menu_bottom_nav_admin.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\menu\\bottom_nav_admin.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_ic_nav_home.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\ic_nav_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_item_booking.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\item_booking.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\layout_fragment_revenue.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\layout\\fragment_revenue.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_bg_tag_green.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\bg_tag_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\drawable_bg_floating_center_circle.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\drawable\\bg_floating_center_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-debug-4:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\user\\.gradle\\daemon\\8.13\\com.example.nhatroapp-main-6:\\xml\\network_security_config.xml"
     }
 ]

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Official Messenger Blue Speech-Bubble Shape -->
+    <path
+        android:fillColor="#0084FF"
+        android:pathData="M50,0 C22.386,0 0,21.043 0,47.004 C0,61.761 7.502,74.832 19.231,83.047 L19.231,100 L35.617,91.004 C40.231,92.254 45.031,92.918 50,92.918 C77.614,92.918 100,71.875 100,45.914 C100,19.953 77.614,0 50,0 Z" />
+
+    <!-- Thick Bold White Lightning Bolt Symbol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,62 L42,35 C43.2,33.5 45.8,33.5 47,35 L58,45.5 L78,25 C79.5,23.5 82,25.5 80.5,27 L60.5,54 C59.3,55.5 56.7,55.5 55.5,54 L44.5,43.5 L24.5,63.5 C23,65 20.5,63.5 22,62 Z" />
+</vector>

@@ -1,151 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.coordinatorlayout.widget.CoordinatorLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F5F5F5">
+    android:orientation="vertical"
+    android:background="#F5F5F7">
 
-    <!-- AppBar + Thống kê (Nâng cao) -->
-    <com.google.android.material.appbar.AppBarLayout
+    <!-- Header Toolbar Chứa Logo App Tròn & Tiêu Đề HỆ THỐNG ĐẶT PHÒNG (CLICK TRỞ VỀ TRANG CHỦ) -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/containerHeaderLogo"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+        android:layout_height="56dp"
+        android:foreground="?android:attr/selectableItemBackground"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardCornerRadius="0dp">
 
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="#0D47A1"
-            android:padding="16dp">
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp"
+            android:orientation="horizontal">
 
+            <!-- Logo Đại Diện Hình Tròn Cân Đối -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                app:cardCornerRadius="17dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#FFFFFF">
+
+                <ImageView
+                    android:id="@+id/imgHeaderLogo"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/logo_app_nhatro" />
+            </androidx.cardview.widget.CardView>
+
+            <!-- Tiêu Đề Top HỆ THỐNG ĐẶT PHÒNG -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="🏠 Quản lý Nhà Trọ"
-                android:textColor="#FFFFFF"
-                android:textSize="20sp"
+                android:layout_marginStart="10dp"
+                android:text="HỆ THỐNG ĐẶT PHÒNG"
+                android:textColor="#1976D2"
+                android:textSize="18sp"
                 android:textStyle="bold" />
 
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                android:layout_marginTop="8dp">
-
-                <TextView
-                    android:id="@+id/tvTongPhong"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="Tổng: 0"
-                    android:textColor="#E3F2FD"
-                    android:textSize="12sp"
-                    android:gravity="center" />
-
-                <TextView
-                    android:id="@+id/tvConTrong"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="Trống: 0"
-                    android:textColor="#C8E6C9"
-                    android:textSize="12sp"
-                    android:gravity="center" />
-
-                <TextView
-                    android:id="@+id/tvDaThue"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="Đã thuê: 0"
-                    android:textColor="#FFCDD2"
-                    android:textSize="12sp"
-                    android:gravity="center" />
-
-                <TextView
-                    android:id="@+id/tvDoanhThu"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1.5"
-                    android:text="Thu: 0 đ"
-                    android:textColor="#FFF9C4"
-                    android:textSize="12sp"
-                    android:gravity="center" />
-            </LinearLayout>
         </LinearLayout>
-    </com.google.android.material.appbar.AppBarLayout>
+    </androidx.cardview.widget.CardView>
 
-    <!-- Nội dung chính -->
-    <LinearLayout
+    <!-- Fragment Container -->
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical"
-        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        android:layout_height="0dp"
+        android:layout_weight="1" />
 
-        <!-- Tìm kiếm + Lọc -->
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:background="#FFFFFF"
-            android:padding="8dp"
-            android:elevation="2dp">
-
-            <EditText
-                android:id="@+id/etSearch"
-                android:layout_width="0dp"
-                android:layout_height="40dp"
-                android:layout_weight="1"
-                android:hint="🔍 Tìm phòng, người thuê..."
-                android:textSize="14sp"
-                android:background="@drawable/bg_search"
-                android:paddingStart="12dp"
-                android:paddingEnd="12dp"
-                android:singleLine="true"
-                android:inputType="text"
-                android:imeOptions="actionSearch"
-                android:layout_marginEnd="8dp" />
-
-            <Spinner
-                android:id="@+id/spFilter"
-                android:layout_width="120dp"
-                android:layout_height="40dp"
-                android:background="@drawable/bg_spinner" />
-        </LinearLayout>
-
-        <!-- Danh sách phòng -->
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/recyclerView"
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_weight="1"
-            android:padding="8dp"
-            android:clipToPadding="false" />
-
-        <!-- Trạng thái rỗng -->
-        <TextView
-            android:id="@+id/tvEmptyState"
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_weight="1"
-            android:text="📭 Không có phòng nào\nNhấn + để thêm phòng mới"
-            android:gravity="center"
-            android:textColor="#9E9E9E"
-            android:textSize="16sp"
-            android:visibility="gone" />
-    </LinearLayout>
-
-    <!-- FAB: Thêm phòng mới -->
-    <com.google.android.material.floatingactionbutton.FloatingActionButton
-        android:id="@+id/fabAdd"
-        android:layout_width="wrap_content"
+    <!-- BottomNavigationView -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigationView"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_gravity="bottom|end"
-        android:layout_margin="16dp"
-        android:contentDescription="Thêm phòng"
-        app:srcCompat="@android:drawable/ic_input_add"
-        app:tint="#FFFFFF"
-        app:backgroundTint="#0D47A1" />
+        android:background="#FFFFFF"
+        app:itemIconSize="24dp"
+        app:itemIconTint="@null"
+        app:itemTextColor="#1976D2"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_nav_customer" />
 
-</androidx.coordinatorlayout.widget.CoordinatorLayout>
+</LinearLayout>

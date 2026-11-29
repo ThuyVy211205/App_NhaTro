@@ -1,28 +1,53 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
     <application
         android:allowBackup="true"
         android:label="@string/app_name"
         android:icon="@drawable/ic_launcher"
         android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config"
         android:theme="@style/Theme.NhaTro">
 
-        <!-- Màn hình chính: danh sách phòng -->
+        <!-- Màn hình Đăng Nhập (Main Launcher) -->
         <activity
-            android:name=".view.MainActivity"
+            android:name=".view.LoginActivity"
             android:exported="true"
-            android:label="@string/app_name">
+            android:label="Đăng Nhập">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
 
-        <!-- Màn hình thêm / sửa phòng -->
+        <!-- Màn hình Đăng Ký Khách Hàng -->
+        <activity
+            android:name=".view.RegisterActivity"
+            android:label="Đăng Ký Tài Khoản" />
+
+        <!-- Màn hình chính phân quyền BottomNavigationView -->
+        <activity
+            android:name=".view.MainActivity"
+            android:label="@string/app_name" />
+
+        <!-- Màn hình chi tiết phòng -->
+        <activity
+            android:name=".view.RoomDetailActivity"
+            android:label="Chi Tiết Phòng" />
+
+        <!-- Màn hình Thanh Toán Tiền Cọc -->
+        <activity
+            android:name=".view.PaymentActivity"
+            android:label="Thanh Toán Tiền Cọc" />
+
+        <!-- Màn hình quản lý / thêm / sửa phòng -->
         <activity
             android:name=".view.AddEditRoomActivity"
-            android:label="Thêm / Sửa Phòng"
+            android:label="Quản Lý &amp; Chỉnh Sửa Phòng"
             android:windowSoftInputMode="adjustResize" />
 
     </application>

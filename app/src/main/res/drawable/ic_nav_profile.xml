@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <!-- Vòng tròn nền: Màu Xanh Teal (Color 1) -->
+  <path
+      android:fillColor="#009688"
+      android:pathData="M12,2C6.48,2 2,6.48 2,12s4.48,10 10,10 10,-4.48 10,-10S17.52,2 12,2z"/>
+  <!-- Đầu người dùng: Màu Vàng Nắng (Color 2) -->
+  <path
+      android:fillColor="#FFC107"
+      android:pathData="M12,6c1.93,0 3.5,1.57 3.5,3.5S13.93,13 12,13s-3.5,-1.57 -3.5,-3.5S10.07,6 12,6z"/>
+  <!-- Áo người dùng: Màu Đỏ Cam Coral (Color 3) -->
+  <path
+      android:fillColor="#FF5722"
+      android:pathData="M12,14c-3.11,0 -6,1.43 -6,3.5V19h12v-1.5c0,-2.07 -2.89,-3.5 -6,-3.5z"/>
+  <!-- Cơ nơ cổ: Màu Xanh Chàm Indigo (Color 4) -->
+  <path
+      android:fillColor="#3F51B5"
+      android:pathData="M11,13.5h2v2h-2z"/>
+</vector>

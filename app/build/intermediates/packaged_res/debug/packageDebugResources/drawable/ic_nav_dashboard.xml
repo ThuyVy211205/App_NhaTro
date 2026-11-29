@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <!-- Khối 1: Xanh Dương Royal (Color 1) -->
+  <path
+      android:fillColor="#1976D2"
+      android:pathData="M3,3h8v8H3z"/>
+  <!-- Khối 2: Xanh Lá Emerald (Color 2) -->
+  <path
+      android:fillColor="#388E3C"
+      android:pathData="M13,3h8v8h-8z"/>
+  <!-- Khối 3: Cam Rực (Color 3) -->
+  <path
+      android:fillColor="#F57C00"
+      android:pathData="M3,13h8v8H3z"/>
+  <!-- Khối 4: Đỏ Crimson (Color 4) -->
+  <path
+      android:fillColor="#D32F2F"
+      android:pathData="M13,13h8v8h-8z"/>
+</vector>
